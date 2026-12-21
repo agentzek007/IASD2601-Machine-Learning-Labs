@@ -66,5 +66,5 @@ Notebookurile folosesc seed-uri fixe. Lab10, MNIST și CIFAR-10 limitează o par
 - Pentru laboratorul 1, cele două caiete de soluție sunt atașate în secțiunea „Your work”, dar Classroom dezactivează „Turn in” și afișează că tema nu mai poate fi predată după termenul din 1 octombrie 2026. Starea rămâne „Missing”.
 - Anunțul profesoarei din 14 decembrie cere încărcarea laboratoarelor și a prezentării până la 17 decembrie 2026. Prezentarea și autoevaluarea sunt teme separate și nu fac parte din acest pachet de laboratoare.
 - Comentariul profesoarei din 16 noiembrie la tema de autoevaluare spune că tabelul prezentărilor a fost actualizat și cere respectarea datei prezentării.
-- Repository-ul privat GitHub al proiectului: [agentzek007/RusuGabrielExamen](https://github.com/agentzek007/RusuGabrielExamen).
+- Repository-ul privat GitHub al proiectului: [agentzek007/IASD2601-Machine-Learning-Labs](https://github.com/agentzek007/IASD2601-Machine-Learning-Labs).
 
