@@ -1,0 +1,4 @@
+*.ipynb -text
+*.csv -text
+*.rar binary
+*.png binary
