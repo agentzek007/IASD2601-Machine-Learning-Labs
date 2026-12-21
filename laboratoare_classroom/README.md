@@ -4,9 +4,7 @@
 
 **Grupa:** IASD 2601
 
-**Program:** USM, Facultatea de Matematică și Informatică, masterat, anul I
-
-Notebookurile sunt separate pe laboratoare. Explicațiile folosesc termeni și exemple intuitive, iar graficele sunt folosite acolo unde ajută analiza. Seturile de date sunt citite direct din ../data/; fișierele profesoarei rămân nemodificate în materiale_profesor/.
+Notebookurile sunt organizate pe laboratoare, iar seturile de date se află în `../data/`. Materialele originale din Classroom sunt păstrate în `materiale_profesor/`.
 
 ## Structură
 
@@ -37,7 +35,7 @@ Nu există un Laborator 06 separat în lista Classroom verificată. Evaluare 1, 
 
 ## Deschidere și rulare în Jupyter
 
-Python 3.13 este folosit pentru mediul verificat.
+Cerință recomandată: Python 3.13.
 
 ~~~powershell
 python -m venv .venv-ml-labs
@@ -51,13 +49,5 @@ jupyter lab
 
 Deschide notebookurile din directoarele lab01–lab12 și neural_networks. Selectează kernelul **Python (ML Labs)**, apoi folosește Run All. Rulează requirements-neural.txt pentru notebookurile cu TensorFlow. Dataseturile MNIST și CIFAR-10 sunt descărcate de Keras la prima rulare; Pima Diabetes este descărcat din OpenML.
 
-Notebookurile folosesc seed-uri fixe. Lab10, MNIST și CIFAR-10 limitează o parte din date pentru ca experimentele să poată rula pe CPU; acest lucru este explicat în notebook și rezultatele trebuie interpretate ca experimente pe eșantion.
+Notebookurile au seed-uri fixe. Lab10, MNIST și CIFAR-10 limitează o parte din date pentru ca experimentele să poată rula pe CPU; acest lucru este explicat în notebook și rezultatele trebuie interpretate ca experimente pe eșantion.
 
-## Predarea indicată în Classroom
-
-- Pentru laboratorul 1, profesoara cere partajarea caietului practic `01_RO_Lab1_` în Google Colab cu `nlupasco.usm@gmail.com`. Caietul practic este deschis în Colab, iar dialogul de acces îl arată pe adresa profesoarei ca Editor.
-- Cele 14 notebookuri din laboratoarele 2–12 și Neural Networks au fost predate în cele șapte teme Classroom corespunzătoare. Classroom afișează predarea întârziată pentru temele cu termen trecut.
-- Pentru laboratorul 1, cele două caiete de soluție sunt atașate în secțiunea „Your work”, dar Classroom dezactivează „Turn in” și afișează că tema nu mai poate fi predată după termenul din 1 octombrie 2026. Starea rămâne „Missing”.
-- Anunțul profesoarei din 14 decembrie cere încărcarea laboratoarelor și a prezentării până la 17 decembrie 2026. Prezentarea și autoevaluarea sunt teme separate și nu fac parte din acest pachet de laboratoare.
-- Comentariul profesoarei din 16 noiembrie la tema de autoevaluare spune că tabelul prezentărilor a fost actualizat și cere respectarea datei prezentării.
-- Repository-ul privat GitHub al proiectului: [agentzek007/IASD2601-Machine-Learning-Labs](https://github.com/agentzek007/IASD2601-Machine-Learning-Labs).
