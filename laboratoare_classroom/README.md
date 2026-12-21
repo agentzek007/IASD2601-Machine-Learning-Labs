@@ -6,13 +6,7 @@
 
 **Program:** USM, Facultatea de Matematică și Informatică, masterat, anul I
 
-**Pregătire anterioară:** CEITI — Web Design; USM FMI — Game Design
-
 Notebookurile sunt separate pe laboratoare. Explicațiile folosesc termeni și exemple intuitive, iar graficele sunt folosite acolo unde ajută analiza. Seturile de date sunt citite direct din ../data/; fișierele profesoarei rămân nemodificate în materiale_profesor/.
-
-## Integritate academică
-
-Aceste materiale au fost pregătite cu asistență AI. Înainte de orice utilizare academică, verifică rezultatele, contribuie cu propria analiză și respectă regulile USM, FMI și ale profesoarei pentru folosirea și declararea asistenței. Fiecare soluție trebuie să poată fi explicată independent la susținere.
 
 ## Structură
 
@@ -67,4 +61,3 @@ Notebookurile folosesc seed-uri fixe. Lab10, MNIST și CIFAR-10 limitează o par
 - Anunțul profesoarei din 14 decembrie cere încărcarea laboratoarelor și a prezentării până la 17 decembrie 2026. Prezentarea și autoevaluarea sunt teme separate și nu fac parte din acest pachet de laboratoare.
 - Comentariul profesoarei din 16 noiembrie la tema de autoevaluare spune că tabelul prezentărilor a fost actualizat și cere respectarea datei prezentării.
 - Repository-ul privat GitHub al proiectului: [agentzek007/IASD2601-Machine-Learning-Labs](https://github.com/agentzek007/IASD2601-Machine-Learning-Labs).
-
