@@ -1,4 +1,4 @@
-# Laboratoare Machine Learning — Rusu Gabriel
+# Laboratoare Machine Learning - Rusu Gabriel
 
 **Student:** Rusu Gabriel
 
@@ -47,7 +47,6 @@ python -m ipykernel install --user --name codex_ml_labs --display-name "Python (
 jupyter lab
 ~~~
 
-Deschide notebookurile din directoarele lab01–lab12 și neural_networks. Selectează kernelul **Python (ML Labs)**, apoi folosește Run All. Rulează requirements-neural.txt pentru notebookurile cu TensorFlow. Dataseturile MNIST și CIFAR-10 sunt descărcate de Keras la prima rulare; Pima Diabetes este descărcat din OpenML.
+Deschide notebookurile din directoarele lab01-lab12 și neural_networks. Selectează kernelul **Python (ML Labs)**, apoi folosește Run All. Rulează requirements-neural.txt pentru notebookurile cu TensorFlow. Dataseturile MNIST și CIFAR-10 sunt descărcate de Keras la prima rulare; Pima Diabetes este descărcat din OpenML.
 
 Notebookurile au seed-uri fixe. Lab10, MNIST și CIFAR-10 limitează o parte din date pentru ca experimentele să poată rula pe CPU; acest lucru este explicat în notebook și rezultatele trebuie interpretate ca experimente pe eșantion.
-
