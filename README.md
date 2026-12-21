@@ -1,4 +1,4 @@
-# Laboratoare Machine Learning — Rusu Gabriel
+# Laboratoare Machine Learning - Rusu Gabriel
 
 **Student:** Rusu Gabriel
 
